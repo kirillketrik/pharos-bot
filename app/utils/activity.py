@@ -60,11 +60,6 @@ def get_common_activities(
         web3_provider: Web3Provider,
         contract_provider: ContractProvider
 ) -> List[Activity]:
-    return [OpenFiActivity(
-        contract_provider=contract_provider,
-        network_provider=network_provider,
-        web3_provider=web3_provider,
-    )]
     return [
         AutoStakingActivity(
             contract_provider=contract_provider,
@@ -105,5 +100,10 @@ def get_common_activities(
             contract_provider=contract_provider,
             web3_provider=web3_provider,
             network_provider=network_provider
+        ),
+        OpenFiActivity(
+            contract_provider=contract_provider,
+            network_provider=network_provider,
+            web3_provider=web3_provider,
         )
     ]
