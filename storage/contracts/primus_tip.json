@@ -1,0 +1,53 @@
+[
+  {
+    "type": "function",
+    "name": "tip",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "tuple",
+        "internalType": "struct TipToken",
+        "components": [
+          {
+            "name": "tokenType",
+            "type": "uint32",
+            "internalType": "uint32"
+          },
+          {
+            "name": "tokenAddress",
+            "type": "address",
+            "internalType": "address"
+          }
+        ]
+      },
+      {
+        "name": "recipient",
+        "type": "tuple",
+        "internalType": "struct TipRecipientInfo",
+        "components": [
+          {
+            "name": "idSource",
+            "type": "string",
+            "internalType": "string"
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "internalType": "string"
+          },
+          {
+            "name": "amount",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "nftIds",
+            "type": "uint256[]",
+            "internalType": "uint256[]"
+          }
+        ]
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "payable"
+  }]
